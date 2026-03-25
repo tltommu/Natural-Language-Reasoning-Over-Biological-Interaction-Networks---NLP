@@ -149,7 +149,7 @@ This rewards:
 
 * Successfully identified rare valid systems
 * Maintained high accuracy on dominant class
-* Achieved a **final score of 0.9293**
+* Achieved a **public score of 0.9293 and private score of 0.8909**
 
 ---
 
